@@ -6,13 +6,14 @@
   
   <!-- Primary Meta Tags -->
   <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
+  <meta name="title" content="Decoupling Semantics and Spatial Grounding: Spatial Visual Prompts for Language-Conditioned Imitation Learning
+ - Anonymous">
   <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <meta name="description" content="While end-to-end Vision-Language-Action (VLA) models have shown promise in robotic manipulation, they inherently couple semantic reasoning, spatial understanding, and continuous action generation. This monolithic paradigm creates a severe alignment bottleneck between high-level language tokens and low-level spatial control. Consequently, such models often struggle with precise target disambiguation, especially under the data-constrained regimes typical of imitation learning. To overcome this limitation, we propose a decoupled architecture that explicitly extracts the language component from the action generation loop. By leveraging off-the-shelf vision-language foundation models, we parse instructions into zero-shot geometric masks, effectively translating complex language into explicit Spatial Visual Prompts (SVP). To seamlessly inject these spatial priors into a continuous action generator, we instantiate our framework as SVP-IL. SVP-IL introduces a gated feature-level fusion mechanism. Unlike naive image-level stacking that causes severe domain shifts and corrupts pre-trained shallow filters, our lightweight module integrates prompt features directly within the deep latent space via a learnable zero-initialized gating parameter. By making both streams trainable, this architecture provides explicit spatial gradient guidance during fine-tuning while ensuring stable optimization. Extensive experiments demonstrate that our decoupled imitation learning paradigm significantly outperforms state-of-the-art end-to-end VLAs and pure visuomotor baselines. Trained on merely 50 to 100 demonstrations, SVP-IL dramatically improves the average success rate on highly ambiguous language-conditioned tasks from 24.0\% to 39.5\% and achieves a 67.8\% success rate on standard benchmarks. Finally, we validate the framework's robustness and sim-to-real transferability through real-world bimanual robotic manipulation. More details and videos can be found at \href{}{SVP-IL.github.io}.">
   <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
+  <meta name="keywords" content="imitation learning, visual learning, manipulation, embodied ai">
   <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
+  <meta name="author" content="Anonymous">
   <meta name="robots" content="index, follow">
   <meta name="language" content="English">
   
